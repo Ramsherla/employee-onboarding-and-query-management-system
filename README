@@ -1,0 +1,31 @@
+# Employee Onboarding and Query Management System
+
+## Overview
+A ServiceNow application developed to automate employee onboarding and employee query management processes.
+
+## Features
+- Employee onboarding requests
+- Employee query submission
+- Approval workflow automation
+- Email notifications
+- Task tracking
+- Reports and dashboards
+
+## Technologies Used
+- ServiceNow
+- Flow Designer
+- Record Producers
+- Custom Tables
+- Reports
+- Dashboards
+
+## Screenshots
+
+### Dashboard
+![Dashboard](screenshots/dashboard.png)
+
+### Onboarding Workflow
+![Flow](screenshots/flow_designer_onboarding.png)
+
+### Reports
+![Reports](screenshots/reports.png)
